@@ -1,0 +1,15 @@
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.env
+secrets/
+data/
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.bin
